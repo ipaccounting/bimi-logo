@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svg version="1.2" width="48" height="48" viewBox="0 0 48 48" xml:space="preserve" baseProfile="tiny-ps" xmlns="http://www.w3.org/2000/svg">
+  <title>bimi-svg-tiny-12-ps</title>
+  <desc>Created with Fabric.js 5.3.0</desc>
+  <defs>
+</defs>
+  <g transform="matrix(0.07205799319601087 0 0 0.07205799319601087 24.499729203264348 24.4997176866437)" id="background-e7d94e91-10ce-4199-a4d9-36fa93f9b1a9">
+    <rect x="-340" y="-340" rx="0" ry="0" width="680" height="680" stroke="none" stroke-width="0" stroke-dasharray="none" stroke-linecap="butt" stroke-dashoffset="0" stroke-linejoin="miter" stroke-miterlimit="4" fill="rgb(255,255,255)" fill-rule="nonzero"/>
+  </g>
+  <g transform="matrix(0.07538374672813446 0 0 0.07538374672813446 24.499164576551745 24.4997176866437)" id="maker-logo">
+    <g>
+      <g transform="matrix(2.3858528030827673 0 0 2.3858528030827677 0.018984753782319785 0.09112681815531687)" id="logo-logo">
+        <g>
+          <g transform="matrix(0.8900269497220326 0 0 0.8900269497220324 0 -2.842171e-14)">
+            <g>
+              <g transform="matrix(1 0 0 1 0 0)">
+                <polygon points="100,100 0,100 0,95.12 95.12,95.12 95.12,-95.12 -95.12,-95.12 -95.12,0 -100,0 -100,-100 100,-100 100,100 " stroke="none" stroke-width="1" stroke-dasharray="none" stroke-linecap="butt" stroke-dashoffset="0" stroke-linejoin="miter" stroke-miterlimit="4" fill="rgb(66,66,66)" fill-rule="nonzero"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(1 0 0 1 2.175381238157314 -3.2227484515548497)" id="tagline-29b8ebe0-e353-47fd-aab8-bf680362ae97-logo">
+        <g>
+          <g transform="matrix(1 0 0 1 0 0)" id="tagline-29b8ebe0-e353-47fd-aab8-bf680362ae97-logo-path-0">
+            <path transform=" translate(-143.12000000000003, 112.74)" d="M 86.59 0 L 10.77 0 L 10.77 -13.54 Q 10.77 -18.61 15.07 -19.53 L 15.07 -19.53 L 33.38 -23.07 L 33.38 -202.87 Q 18.15 -205.64 14.46 -206.56 Q 10.77 -207.49 10.77 -212.26 L 10.77 -212.26 L 10.77 -225.48 L 86.59 -225.48 L 86.59 -212.26 Q 86.59 -207.18 81.83 -206.26 L 81.83 -206.26 L 63.68 -202.87 L 63.68 -23.07 Q 77.83 -20.46 82.9 -19.23 L 82.9 -19.23 Q 86.59 -18.3 86.59 -13.54 L 86.59 -13.54 L 86.59 0 Z M 182.26 0 L 106.74 0 L 106.74 -13.23 Q 106.74 -18.3 111.36 -19.23 L 111.36 -19.23 L 129.35 -22.61 L 129.35 -202.57 Q 114.13 -205.33 111.36 -206.26 L 111.36 -206.26 Q 106.74 -207.18 106.74 -212.26 L 106.74 -212.26 L 106.74 -225.48 L 191.8 -225.48 Q 212.72 -225.48 228.87 -220.87 L 228.87 -220.87 L 228.87 -221.18 Q 275.47 -205.95 275.47 -155.65 L 275.47 -155.65 Q 275.47 -123.2 254.09 -104.59 L 254.09 -104.59 Q 231.17 -84.44 191.8 -84.44 L 191.8 -84.44 L 159.65 -84.44 L 159.65 -23.07 Q 163.19 -21.84 177.8 -19.23 L 177.8 -19.23 Q 182.26 -18.3 182.26 -13.23 L 182.26 -13.23 L 182.26 0 Z M 159.65 -201.64 L 159.65 -109.05 L 191.8 -109.05 Q 217.18 -109.05 231.17 -121.66 L 231.17 -121.66 Q 245.32 -134.43 245.32 -155.96 L 245.32 -155.96 L 245.02 -156.27 Q 245.02 -177.34 231.79 -189.65 L 231.79 -189.65 Q 218.87 -201.64 191.8 -201.64 L 191.8 -201.64 L 159.65 -201.64 Z" stroke-linecap="butt" stroke="none" stroke-width="0" stroke-dasharray="none" stroke-dashoffset="0" stroke-linejoin="miter" stroke-miterlimit="4" fill="rgb(66,66,66)" fill-rule="nonzero"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
